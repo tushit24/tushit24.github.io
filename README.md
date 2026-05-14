@@ -1,1 +1,1 @@
-# tushit24.github.io
+# tushit24.github.com
